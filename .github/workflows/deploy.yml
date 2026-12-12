@@ -23,7 +23,7 @@ jobs:
 
       - run: flutter pub get
 
-      - run: flutter build web --release --base-href "/nama-repository/"
+      - run: flutter build web --release --base-href "/liyaproject/"
 
       - uses: actions/upload-pages-artifact@v3
         with:
